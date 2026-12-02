@@ -32,7 +32,7 @@ export const router = createRouter({
   ],
 })
 
-export type CategoriaSlug = 'videoarte' | 'ilustracion-digital' | 'pintura'
+export type CategoriaSlug = 'videoarte' | 'ilustracion' | 'pintura'
 
 export interface Categoria {
   slug: CategoriaSlug

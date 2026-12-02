@@ -17,7 +17,7 @@ const { obra, abierto, abrir } = useObraDialog()
     <h1 class="relative font-display text-5xl italic md:text-7xl">Katherina Sánchez-Bas</h1>
     <p class="relative mt-4 text-lg text-muted-foreground">Videoarte · Ilustración · Pintura</p>
   </section>
-  <div class="tartan h-6"></div>
+  <div class="tartan h-8"></div>
     <section class="mx-auto max-w-6xl px-4 py-16">
     <h2 class="mb-8 text-center text-3xl">Explora por técnica</h2>
     <div class="grid grid-cols-1 gap-6 md:grid-cols-3">

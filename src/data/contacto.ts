@@ -3,5 +3,5 @@ export const contacto = {
   email: 'ksanchezbas@gmail.com',
   telefono: '+34 669 613 479',
   ciudad: 'Valencia, España',
-  instagram: 'https://instagram.com/kathxyzz',
+  // instagram: 'https://instagram.com/kathxyzz',
 }
