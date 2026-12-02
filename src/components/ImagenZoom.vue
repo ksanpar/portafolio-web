@@ -92,7 +92,7 @@ function alRueda(e: WheelEvent) {
 
 <div
   class="absolute bottom-3 right-3 flex gap-1 rounded-full bg-background/90 p-1 opacity-0 shadow-md transition-opacity duration-200
-         group-hover:opacity-100 group-focus-within:opacity-100 [@media(hover:none)]:opacity-100"
+         group-hover:opacity-100 group-has-[:focus-visible]:opacity-100 [@media(hover:none)]:opacity-100"
 >
       <Button variant="ghost" size="icon-sm" aria-label="Alejar" :disabled="zoom <= MIN" @click="ajustar(zoom - 0.5)">
         <Minus />

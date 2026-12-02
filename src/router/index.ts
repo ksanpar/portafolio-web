@@ -47,4 +47,7 @@ export interface Obra {
   fecha: string
   material: string
   imagen: string
+  videoEmbed?: string 
+  enlace?: string
 }
+

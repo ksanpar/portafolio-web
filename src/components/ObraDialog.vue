@@ -12,7 +12,6 @@ const open = defineModel<boolean>('open', { required: true })
 const ratio = ref(1)
 const ratioVisor = computed(() => (props.obra?.videoEmbed ? 16 / 9 : ratio.value))
 
-// ancho de la burbuja = alto máximo de la obra × su proporción + el padding (3rem)
 const ancho = computed(
   () =>
     `min(calc(100vw - 2rem), max(24rem, calc(min(70vh, calc(100vh - 17rem)) * ${ratioVisor.value} + 3rem)))`,
