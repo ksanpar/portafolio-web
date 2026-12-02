@@ -2,8 +2,6 @@
 
 </script>
 
-<template>
-  <main>   
+<template> 
     <RouterView />
-  </main>
 </template>
