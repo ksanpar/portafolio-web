@@ -1,6 +1,8 @@
 import type { Obra } from '@/router'
+const anio = (o: Obra) => Number(o.fecha.match(/\d{4}/)?.[0] ?? 0)
 
-export const obras: Obra[] = [
+
+const listaObras: Obra[] = [
   {
     id: 'obra-01', titulo: 'take a bite', categoria: 'pintura', fecha: '2026',
     material: 'Óleo sobre lienzo',
@@ -37,3 +39,4 @@ export const obras: Obra[] = [
     imagen: '/imagenes/obras/Typeshi.png',
   },
 ]
+export const obras: Obra[] = [...listaObras].sort((a, b) => anio(b) - anio(a))
