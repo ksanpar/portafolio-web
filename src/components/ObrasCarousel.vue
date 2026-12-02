@@ -7,9 +7,9 @@ const emit = defineEmits<{ abrir: [obra: Obra] }>()
 </script>
 
 <template>
-  <Carousel class="mx-auto w-full max-w-6xl px-4 md:px-14" :opts="{ align: 'start', loop: true }">
-    <CarouselContent class="py-10">
-      <CarouselItem v-for="obra in obras" :key="obra.id" class="basis-4/5 sm:basis-1/2 lg:basis-1/3">
+  <Carousel class="mx-auto w-full max-w-[90rem] xl:px-12 px-4 md:px-14" :opts="{ align: 'start', loop: true }">
+<CarouselContent class="ml-0! py-10">
+<CarouselItem v-for="obra in obras" :key="obra.id" class="basis-4/5 px-3! sm:basis-1/2 lg:basis-1/2 xl:basis-1/3">
         <button
           type="button"
           class="group relative block aspect-4/5 w-full overflow-hidden rounded-t-full transition-all duration-300

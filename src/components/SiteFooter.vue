@@ -6,8 +6,7 @@ import { contacto } from '@/data/contacto'
 <template>
   <footer id="contacto" class="tartan pb-8">
     <div class="lace" aria-hidden="true"></div>
-    <div class="mx-auto mt-6 flex max-w-4xl flex-col gap-6 rounded-3xl bg-background/95 p-6 text-foreground md:flex-row md:justify-between">
-      <div>
+<div class="mx-4 mt-6 flex max-w-xl flex-col gap-6 rounded-3xl bg-background/95 p-6 text-foreground sm:mx-auto md:flex-row md:justify-between">      <div>
         <h3 class="text-xl font-semibold">{{ contacto.nombre }}</h3>
         <p class="text-sm text-muted-foreground">Videoarte · Ilustración · Pintura</p>
       </div>

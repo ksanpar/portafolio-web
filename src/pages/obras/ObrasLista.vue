@@ -14,7 +14,7 @@ const titulo = computed(() => categorias.find(c => c.slug === props.categoria)?.
 </script>
 
 <template>
-  <section class="mx-auto max-w-6xl px-4 py-12">
+  <section class="mx-auto max-w-[90rem] xl:px-12 px-4 py-12">
     <h1 class="mb-6 text-center text-4xl">{{ titulo }}</h1>
 
     <div class="mb-8 flex flex-wrap justify-center gap-2">
