@@ -29,12 +29,12 @@ const listaObras: Obra[] = [
     imagen: '/imagenes/obras/Ñamñam.jpg',
   },
             {
-    id: 'obra-06', titulo: 'fib', categoria: 'ilustracion', fecha: '2025',
+    id: 'obra-06', titulo: 'sin título', categoria: 'ilustracion', fecha: '2025',
     material: 'Ilustración digital',
     imagen: '/imagenes/obras/Pium.png',
   },
               {
-    id: 'obra-07', titulo: 'oc', categoria: 'ilustracion', fecha: '2024',
+    id: 'obra-07', titulo: 'sin título', categoria: 'ilustracion', fecha: '2024',
     material: 'Ilustración digital',
     imagen: '/imagenes/obras/Typeshi.png',
   },
@@ -74,8 +74,8 @@ const listaObras: Obra[] = [
     enlace: 'https://upvedues.sharepoint.com/sites/PFT_GRA_13123_2025-Vdeoexperimentalymotiongraphics/_layouts/15/stream.aspx?id=%2Fsites%2FPFT%5FGRA%5F13123%5F2025%2DVdeoexperimentalymotiongraphics%2FDocumentos%20compartidos%2F6%20POESIA%20VISUAL%20Y%20PROYECTO%2FEstudiantes%20Videocollage%2Fkatherina%20s%C3%A1nchez%2Dbas%20parfionava%2Fsanchezbas%5Fkatherina%5Fcollage%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ee0ad4f70%2Dd4d7%2D47cf%2D8f28%2Dee3fe3bdc791&share=cQrLTx7SpOpTTrcpm0zh2ZCOEgUDpRY8%2DwI0zQzNZz9x2oFvxw', 
   },
                         {
-    id: 'obra-13', titulo: 'button.exe', categoria: 'videoarte', fecha: '2025',
-    material: 'Video experimental',
+    id: 'obra-13', titulo: 'buttonfind.exe', categoria: 'videoarte', fecha: '2025',
+    material: 'Video collage',
     imagen: '/imagenes/obras/Screenshot_8.png',
     videoEmbed: 'https://upvedues.sharepoint.com/sites/PFT_GRA_13123_2025-Vdeoexperimentalymotiongraphics/_layouts/15/embed.aspx?UniqueId=e113c5f4-ad94-49a7-872b-a4e52e761245&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create" width="640" height="360" frameborder="0" scrolling="no" allowfullscreen title="ProyectoFinal.mp4',  
     enlace: 'https://upvedues.sharepoint.com/sites/PFT_GRA_13123_2025-Vdeoexperimentalymotiongraphics/_layouts/15/stream.aspx?id=%2Fsites%2FPFT%5FGRA%5F13123%5F2025%2DVdeoexperimentalymotiongraphics%2FDocumentos%20compartidos%2F6%20POESIA%20VISUAL%20Y%20PROYECTO%2FEstudiantes%20PROYECTO%20PERSONAL%2FOlga%20Kosheleva%20y%20Katherina%20S%C3%A1nchez%2DBas%2FProyectoFinal%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ee0b1b76c%2D0040%2D4955%2D872a%2D88069fcc42e7&share=cQr0xRPhlK2nSYcrpOUudhJFEgUDDE69C8FAfjWRTUOCKDxhjg', 
@@ -114,6 +114,16 @@ const listaObras: Obra[] = [
     id: 'obra-20', titulo: 'run', categoria: 'pintura', fecha: '2025',
     material: 'Técnica mixta sobre contrachapado, 100 x 81 cm',
     imagen: '/imagenes/obras/Screenshot_1.png',
+  },
+                {
+    id: 'obra-21', titulo: 'Yeri', categoria: 'ilustracion', fecha: '2024',
+    material: 'Ilustración digital',
+    imagen: '/imagenes/obras/yeri.png',
+  },
+                  {
+    id: 'obra-22', titulo: 'sin título', categoria: 'ilustracion', fecha: '2023',
+    material: 'Ilustración digital',
+    imagen: '/imagenes/obras/em.jpg',
   },
 ]
 export const obras: Obra[] = [...listaObras].sort((a, b) => anio(b) - anio(a))

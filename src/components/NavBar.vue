@@ -20,7 +20,7 @@ const irAContacto = () => {
 <template>
   <header class="sticky top-0 z-40 border-b bg-background/80 backdrop-blur">
     <div class="mx-auto flex max-w-[90rem] xl:px-12 items-center justify-between px-4 py-4">
-      <RouterLink to="/" class="font-display text-xl italic">Portafolio</RouterLink>
+      <RouterLink to="/" class="font-display text-xl italic">Portafolio ⋆.ೃ࿔*:･</RouterLink>
 
       <NavigationMenu class="hidden md:flex">
         <NavigationMenuList>

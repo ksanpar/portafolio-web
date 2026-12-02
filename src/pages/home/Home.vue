@@ -21,12 +21,12 @@ const { obra, abierto, abrir } = useObraDialog()
       {{ contacto.nombre }}
     </h1>
     <p class="mt-4 text-lg text-primary-foreground/90 drop-shadow md:text-2xl xl:text-3xl">
-      Videoarte · Ilustración · Pintura
+      ☆ Videoarte ✧ Ilustración ✧ Pintura ☆
     </p>
   </div>
 </section>
     <section class="mx-auto max-w-[90rem] xl:px-12 px-4 py-16">
-    <h2 class="mb-8 text-center text-3xl">Explora por técnica</h2>
+    <h2 class="mb-8 text-center text-5xl">Explora por técnica 𖦹</h2>
     <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
       <RouterLink v-for="c in categorias" :key="c.slug"
         :to="{ name: 'categoria', params: { categoria: c.slug } }" class="group">
@@ -47,7 +47,8 @@ const { obra, abierto, abrir } = useObraDialog()
     </div>
   </section>
   <section class="bg-muted/50 py-16">
-  <h2 class="mb-4 text-center text-3xl">Obras</h2>
+  <h2 class=" text-center text-5xl">Obras</h2>
+    <h3 class=" text-center text-4xl">𓆝 𓆟 𓆞 𓆝 𓆟</h3>
   <ObrasCarousel :obras="obras" @abrir="abrir" />
 </section>
 <ObraDialog v-model:open="abierto" :obra="obra" />
