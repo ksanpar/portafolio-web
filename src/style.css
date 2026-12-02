@@ -1,10 +1,34 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Nunito:wght@400;600&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: 'Nunito', ui-sans-serif, sans-serif;
+  --font-display: 'Fraunces', ui-serif, serif;
+  --animate-float: float 6s ease-in-out infinite;
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+}
+
+/* Tartán verde, azul y marrón */
+@utility tartan {
+  background-color: #3f6b52;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(70,110,140,.55) 0 18px, transparent 18px 60px, rgba(95,65,45,.5) 60px 66px, transparent 66px 100px),
+    repeating-linear-gradient(0deg, rgba(70,110,140,.55) 0 18px, transparent 18px 60px, rgba(95,65,45,.5) 60px 66px, transparent 66px 100px),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.06) 0 2px, transparent 2px 5px);
+}
+
+/* Borde de encaje (festón) */
+@utility lace {
+  height: 14px;
+  background: radial-gradient(circle at 12px 0, transparent 9px, var(--card) 9.5px, var(--card) 12px, transparent 12.5px) 0 0 / 24px 14px repeat-x;
+}
 
 @theme inline {
   --font-heading: var(--font-sans);
@@ -49,25 +73,25 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --radius: 1rem;
+  --background: #f6f1e4;           /* crema */
+  --foreground: #3b2f25;           /* marrón profundo */
+  --card: #fbf8ef;
+  --card-foreground: #3b2f25;
+  --popover: #fbf8ef;
+  --popover-foreground: #3b2f25;
+  --primary: #3f6b52;              /* verde bosque */
+  --primary-foreground: #fbf8ef;
+  --secondary: #cfe0e3;            /* azul niebla */
+  --secondary-foreground: #2c4a52;
+  --muted: #ebe4d0;
+  --muted-foreground: #7a6a58;
+  --accent: #d6e4d0;               /* verde salvia */
+  --accent-foreground: #2f4f3b;
+  --border: #d9cdb2;
+  --input: #d9cdb2;
+  --ring: #6a9a85;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -120,6 +144,7 @@
 @layer base {
   * {
     @apply border-border outline-ring/50;
+    h1, h2, h3 { font-family: var(--font-display); }
   }
   body {
     @apply bg-background text-foreground;
