@@ -17,3 +17,20 @@ export const router = createRouter({
     }
   ]
 })
+
+export type CategoriaSlug = 'videoarte' | 'ilustracion-digital' | 'pintura'
+
+export interface Categoria {
+  slug: CategoriaSlug
+  nombre: string
+  imagen: string
+}
+
+export interface Obra {
+  id: string
+  titulo: string
+  categoria: CategoriaSlug
+  fecha: string
+  material: string
+  imagen: string
+}
